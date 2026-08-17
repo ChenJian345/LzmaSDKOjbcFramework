@@ -1,3 +1,5 @@
+
+
 # LzmaSDKOjbcFramework
 
 This is a LZMA compress Framework use by iOS platform. Based on [LzmaSDKObjC](https://github.com/OlehKulykov/LzmaSDKObjC)
@@ -21,7 +23,7 @@ So I create a Framework object and build an iOS framework directly. Hope it help
 $ pod install
 ```
 
-### Step2. Open the xCode workspace project file, like this.
+### Step2. Open the `LzmaSDKObjC.xcworkspace` project file, like this.
    ![](http://ww1.sinaimg.cn/large/006tNc79jw1fa152lbm1nj30ie0tqacp.jpg)
 
 ### Step3. Archive and copy the `LzmaSDKObjC.framework` to your project.
